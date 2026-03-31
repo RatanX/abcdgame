@@ -1,0 +1,106 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {  
+}
+
+.bgimage{
+    position: fixed;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+h1 {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3vw;
+}
+
+.main{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0%;
+}
+
+.img{
+ 
+    margin: 1%;
+}
+
+.keyboard{
+    position: relative;
+    text-align: center;
+    box-sizing: border-box;
+  
+
+}
+
+.image{   margin-top: 30%;
+    position: relative;
+    width: 15vw;
+   
+}
+
+
+.letter{   margin-top: 28%;
+    position: relative;
+    width: 18vw;
+    font-size: 20vw;
+    font-family: "Akaya Kanadaka", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+.btn{
+    position: relative;
+    width: 5.5vw;
+   
+    margin: 4px;
+   border-radius: 15px;
+   border: 1px solid rgb(0, 131, 0);
+   background: #48dd3a;
+   font-size: 2.1vw;
+
+   box-shadow: 0 4px 4px 0 rgba(13, 13, 13, 0.475), 0 6px 10px 0 rgba(10, 10, 10, 0.927);
+   text-align: center;  
+}
+
+
+.firstline{
+    display:-webkit-inline-box;
+   margin: 0px;
+    padding: 5px;
+    border-radius: 15px;
+}
+.secondline{
+    display:-webkit-inline-box;
+  
+    border-radius: 0px 0px 15px 15px;
+    padding: 5px;
+}
+.thirdline{
+    display:-webkit-inline-box;
+   
+    padding: 5px;
+    border-radius: 0px 0px 15px 15px;
+}
+
+.for{
+    margin: 25px;
+    font-size: 3vw;
+    margin-top: 18%;
+}
+
+.btn:active {
+        background-color: #3e8e41;
+        box-shadow: 0 5px #666;
+        transform: translateY(4px);
+      }
